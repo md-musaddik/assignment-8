@@ -1,0 +1,273 @@
+[
+  {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg",
+    "title": "WhatsApp Messenger",
+    "companyName": "WhatsApp LLC",
+    "id": 1,
+    "description": "Simple. Reliable. Secure. Experience private messaging and calling for free, available on phones all over the world.",
+    "size": 75.4,
+    "reviews": 11843250,
+    "ratingAvg": 4.3,
+    "downloads": "5B+",
+    "ratings": [
+      { "name": "1 star", "count": 354000 },
+      { "name": "2 star", "count": 592500 },
+      { "name": "3 star", "count": 1422000 },
+      { "name": "4 star", "count": 3555000 },
+      { "name": "5 star", "count": 6278250 }
+    ]
+  },
+  {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png",
+    "title": "Instagram",
+    "companyName": "Instagram",
+    "id": 2,
+    "description": "Connect with friends, share what you're up to, or see what's new from others all over the world.",
+    "size": 102.8,
+    "reviews": 9657320,
+    "ratingAvg": 4.1,
+    "downloads": "1B+",
+    "ratings": [
+      { "name": "1 star", "count": 965732 },
+      { "name": "2 star", "count": 1448598 },
+      { "name": "3 star", "count": 2414330 },
+      { "name": "4 star", "count": 2897196 },
+      { "name": "5 star", "count": 3862928 }
+    ]
+  },
+  
+  {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg",
+    "title": "Netflix",
+    "companyName": "Netflix, Inc.",
+    "id": 4,
+    "description": "Watch TV shows and movies recommended just for you, including award-winning Netflix original series, movies, and documentaries.",
+    "size": 67.2,
+    "reviews": 4521890,
+    "ratingAvg": 4.0,
+    "downloads": "1B+",
+    "ratings": [
+      { "name": "1 star", "count": 226094 },
+      { "name": "2 star", "count": 452189 },
+      { "name": "3 star", "count": 904378 },
+      { "name": "4 star", "count": 1356567 },
+      { "name": "5 star", "count": 2441662 }
+    ]
+  },
+  {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b8/YouTube_Logo_2017.svg",
+    "title": "YouTube",
+    "companyName": "Google LLC",
+    "id": 5,
+    "description": "Get the official YouTube app for Android phones and tablets. See what the world is watching.",
+    "size": 45.3,
+    "reviews": 12547890,
+    "ratingAvg": 4.2,
+    "downloads": "10B+",
+    "ratings": [
+      { "name": "1 star", "count": 627394 },
+      { "name": "2 star", "count": 1254789 },
+      { "name": "3 star", "count": 2509578 },
+      { "name": "4 star", "count": 3764367 },
+      { "name": "5 star", "count": 5646550 }
+    ]
+  },
+  {
+    "image": "https://upload.wikimedia.org/wikipedia/en/a/a9/TikTok_logo.svg",
+    "title": "TikTok",
+    "companyName": "TikTok Ltd.",
+    "id": 6,
+    "description": "TikTok is THE destination for mobile videos. On TikTok, short-form videos are exciting, spontaneous, and genuine.",
+    "size": 218.7,
+    "reviews": 8745620,
+    "ratingAvg": 4.0,
+    "downloads": "3B+",
+    "ratings": [
+      { "name": "1 star", "count": 874562 },
+      { "name": "2 star", "count": 1311843 },
+      { "name": "3 star", "count": 2186405 },
+      { "name": "4 star", "count": 2623686 },
+      { "name": "5 star", "count": 3498248 }
+    ]
+  },
+  {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Zoom_Communications_Logo.svg",
+    "title": "Zoom Cloud Meetings",
+    "companyName": "Zoom",
+    "id": 7,
+    "description": "Stay connected wherever you go – start or join a secure meeting with flawless video and audio, instant screen sharing, and cross-platform instant messaging.",
+    "size": 145.6,
+    "reviews": 3256890,
+    "ratingAvg": 4.3,
+    "downloads": "500M+",
+    "ratings": [
+      { "name": "1 star", "count": 97706 },
+      { "name": "2 star", "count": 162844 },
+      { "name": "3 star", "count": 390826 },
+      { "name": "4 star", "count": 977066 },
+      { "name": "5 star", "count": 1697448 }
+    ]
+  },
+  {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg",
+    "title": "Amazon Shopping",
+    "companyName": "Amazon Mobile LLC",
+    "id": 8,
+    "description": "Shop millions of products, compare prices, read reviews, and manage orders on the go.",
+    "size": 89.2,
+    "reviews": 4521780,
+    "ratingAvg": 4.2,
+    "downloads": "1B+",
+    "ratings": [
+      { "name": "1 star", "count": 226089 },
+      { "name": "2 star", "count": 452178 },
+      { "name": "3 star", "count": 904356 },
+      { "name": "4 star", "count": 1356534 },
+      { "name": "5 star", "count": 2441623 }
+    ]
+  },
+  {
+    "image": "https://upload.wikimedia.org/wikipedia/en/c/c4/Snapchat_logo.svg",
+    "title": "Snapchat",
+    "companyName": "Snap Inc",
+    "id": 9,
+    "description": "Snapchat is a fast and fun way to share the moment with your friends and family.",
+    "size": 112.4,
+    "reviews": 6254890,
+    "ratingAvg": 3.8,
+    "downloads": "1B+",
+    "ratings": [
+      { "name": "1 star", "count": 1250978 },
+      { "name": "2 star", "count": 937483 },
+      { "name": "3 star", "count": 937483 },
+      { "name": "4 star", "count": 1250978 },
+      { "name": "5 star", "count": 1874967 }
+    ]
+  },
+  {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/ca/LinkedIn_logo_initials.png",
+    "title": "LinkedIn",
+    "companyName": "LinkedIn Corporation",
+    "id": 10,
+    "description": "Manage your professional identity. Build and engage with your professional network.",
+    "size": 78.9,
+    "reviews": 3254780,
+    "ratingAvg": 4.1,
+    "downloads": "500M+",
+    "ratings": [
+      { "name": "1 star", "count": 162739 },
+      { "name": "2 star", "count": 325478 },
+      { "name": "3 star", "count": 650956 },
+      { "name": "4 star", "count": 976434 },
+      { "name": "5 star", "count": 1632173 }
+    ]
+  },
+  {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Logo_of_Twitter.svg",
+    "title": "Twitter",
+    "companyName": "Twitter, Inc.",
+    "id": 11,
+    "description": "From breaking news and entertainment to sports and politics, get the full story with all the live commentary.",
+    "size": 65.7,
+    "reviews": 7421580,
+    "ratingAvg": 3.9,
+    "downloads": "1B+",
+    "ratings": [
+      { "name": "1 star", "count": 1484316 },
+      { "name": "2 star", "count": 1113237 },
+      { "name": "3 star", "count": 1113237 },
+      { "name": "4 star", "count": 1484316 },
+      { "name": "5 star", "count": 2226474 }
+    ]
+  },
+  {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/05/Facebook_Logo_%282019%29.png",
+    "title": "Facebook",
+    "companyName": "Facebook",
+    "id": 12,
+    "description": "Keep up with friends, share what's happening in your life, and see what's new from others all over the world.",
+    "size": 95.3,
+    "reviews": 10547890,
+    "ratingAvg": 3.9,
+    "downloads": "5B+",
+    "ratings": [
+      { "name": "1 star", "count": 2109578 },
+      { "name": "2 star", "count": 1582183 },
+      { "name": "3 star", "count": 1582183 },
+      { "name": "4 star", "count": 2109578 },
+      { "name": "5 star", "count": 3164368 }
+    ]
+  },{
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png",
+    "title": "Instagram",
+    "companyName": "Instagram",
+    "id": 2,
+    "description": "Connect with friends, share what you're up to, or see what's new from others all over the world.",
+    "size": 102.8,
+    "reviews": 9657320,
+    "ratingAvg": 4.1,
+    "downloads": "1B+",
+    "ratings": [
+      { "name": "1 star", "count": 965732 },
+      { "name": "2 star", "count": 1448598 },
+      { "name": "3 star", "count": 2414330 },
+      { "name": "4 star", "count": 2897196 },
+      { "name": "5 star", "count": 3862928 }
+    ]
+  },
+  
+  {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg",
+    "title": "Netflix",
+    "companyName": "Netflix, Inc.",
+    "id": 4,
+    "description": "Watch TV shows and movies recommended just for you, including award-winning Netflix original series, movies, and documentaries.",
+    "size": 67.2,
+    "reviews": 4521890,
+    "ratingAvg": 4.0,
+    "downloads": "1B+",
+    "ratings": [
+      { "name": "1 star", "count": 226094 },
+      { "name": "2 star", "count": 452189 },
+      { "name": "3 star", "count": 904378 },
+      { "name": "4 star", "count": 1356567 },
+      { "name": "5 star", "count": 2441662 }
+    ]
+  },
+  {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b8/YouTube_Logo_2017.svg",
+    "title": "YouTube",
+    "companyName": "Google LLC",
+    "id": 5,
+    "description": "Get the official YouTube app for Android phones and tablets. See what the world is watching.",
+    "size": 45.3,
+    "reviews": 12547890,
+    "ratingAvg": 4.2,
+    "downloads": "10B+",
+    "ratings": [
+      { "name": "1 star", "count": 627394 },
+      { "name": "2 star", "count": 1254789 },
+      { "name": "3 star", "count": 2509578 },
+      { "name": "4 star", "count": 3764367 },
+      { "name": "5 star", "count": 5646550 }
+    ]
+  },
+  {
+    "image": "https://upload.wikimedia.org/wikipedia/en/a/a9/TikTok_logo.svg",
+    "title": "TikTok",
+    "companyName": "TikTok Ltd.",
+    "id": 6,
+    "description": "TikTok is THE destination for mobile videos. On TikTok, short-form videos are exciting, spontaneous, and genuine.",
+    "size": 218.7,
+    "reviews": 8745620,
+    "ratingAvg": 4.0,
+    "downloads": "3B+",
+    "ratings": [
+      { "name": "1 star", "count": 874562 },
+      { "name": "2 star", "count": 1311843 },
+      { "name": "3 star", "count": 2186405 },
+      { "name": "4 star", "count": 2623686 },
+      { "name": "5 star", "count": 3498248 }
+    ]
+  }
+]

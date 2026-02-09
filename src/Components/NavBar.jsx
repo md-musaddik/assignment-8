@@ -1,6 +1,6 @@
 import React from 'react';
-import logo from '../src/assets/logo.png'
-import gitImg from '../src/assets/fi_2111432.png'
+import logo from '/src/assets/logo.png'
+import gitImg from '/src/assets/fi_2111432.png'
 import { Link } from 'react-router';
 const NavBar = () => {
     return (
